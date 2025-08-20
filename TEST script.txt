@@ -1,0 +1,5 @@
+### Run SERVER
+uvicorn main:app --host 0.0.0.0 --port 8000
+
+### Test
+curl -X POST http://127.0.0.1:8000/predict      -H "Content-Type: application/json"      -d '{"img_path": "your_image_path.jpg"}'
